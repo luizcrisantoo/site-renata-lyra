@@ -1,0 +1,9 @@
+/* Paleta da Dra. Renata Lyra: cinza e dourado da marca */
+:root {
+  --brand: #6b655d; --brand-strong: #57524b; --brand-deep: #423e38; --gold: #ece0c8; --accent: #c2a46e; --wine: #2a2723; --wine-deep: #1c1a17;
+  --bg-1: #fbfaf8; --bg-2: #f4f2ee; --bg-3: #e8e4dc; --bg-4: #57524b; --bg-5: #48443e; --bg-6: #423e38; --bg-7: #2e2b27;
+  --text: #24211d; --text-muted: #59544d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e6e0d4; --line: #ebe7df;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
